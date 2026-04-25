@@ -176,8 +176,8 @@
 .neHotem8 i{background-image: url(../img/hot8-8.jpg);}
 .neHotem9 i{background-image: url(../img/hot9-9.jpg);}
 /*neClass*/
-#neClass{background: #fff;}
-.NECclass{display: block;position: relative;margin: auto;height: 610px;top: 0;background: #fff;}
+#neClass{display: none;background: #fff;}
+.NECclass{position: relative;margin: auto;height: 610px;top: 0;background: #fff;}
 .NECclasstit{margin-left: 0 !important;}
 .NECclassH{height: 65px;background: #FBFBFB;}
 .NECclassH ul li{line-height: 65px;color: #222;}
