@@ -9,8 +9,8 @@
 .NEhNav i{display: inline-block;width: 0;height: 5px;background: #C80E2F;position: absolute;transition: all 0.3s;}
 .NEhNav li a:hover i{width: 100%;}
 .NEhNav li a:hover{color: #000;}
-.NEhBtn{width: 120px;height: 120px;background: #C80E2F;position: absolute;right: 0;opacity: 1 !important;cursor: pointer;}
-.NEhBtn i{display: inline-block;width: 35px;height: 23px;margin: 50px 43px;background-image: url(../img/topBar.png);background-position: 0 -5px;}
+.NEhBtn{width: 120px;height: 100px;background: #C80E2F;position: absolute;right: 0;opacity: 1 !important;cursor: pointer;}
+.NEhBtn i{display: inline-block;width: 35px;height: 23px;margin: 38.5px 43px;background-image: url(../img/topBar.png);background-position: 0 -5px;}
 /*NEhHide*/
 .NEhHide{width: 1260px;height: 577px;background: #282b2d;position: absolute;right: 0;top: 100px;display: none;cursor: auto;}
 .NEhTit{width: 100%;height: 85px;background: #000;position: relative;}
@@ -25,11 +25,11 @@
 .NEhClass ul li a{display: inline-block;width: 5px;height: 12px;background: #C80E2F;vertical-align: middle;margin-right: 35px;}
 .NEhClass ul li:first-child a{margin-left: 80px;}
 .NEhClass ul li:first-child{width: 40%;}
-.NEhClass ul li:last-child{width: 59%;border-left: 1px solid #454545;}
+.NEhClass ul li:last-child{width: 59%;border-left: 3px solid #C80E2F;}
 .NEhItem{width: 100%;height: 440px;background: #000;}
 .NEhItem ul li{float: left;height: 440px;}
 .NEhItem ul li:first-child{width: 40%;}
-.NEhItem ul li:last-child{width: 59%;border-left: 1px solid #454545;}
+.NEhItem ul li:last-child{width: 59%;border-left: 3px solid #C80E2F;}
 /*NEhHide-PC*/
 .NEhClient{width: 100%;font-size: 14px;line-height: 30px;}
 .NEhClient li{position: relative;}
@@ -57,7 +57,7 @@
 .NEbPicZ1 p{line-height: 35px;margin-top: 10px;text-indent: 2em;}
 .NEbPicZ1 a{width: 140px;height: 50px;display: inline-block;margin-top: 20px;background-image: url(../img/btn_be7fb80.png);}
 .NEbPic{height: 820px;width: 100%;min-width: 1260px;}
-.NEbPic li{background-image: url(../img/1.jpg);height: 820px;width: 100%;background-position: center 0;float: left;position: absolute;min-width: 1260px;z-index: 0;opacity: 0;}
+.NEbPic li{background-image: url(../img/1.jpg);height: 820px;width: 100%;background-position: center center;background-size: cover;background-repeat: no-repeat;float: left;position: absolute;min-width: 1260px;z-index: 0;opacity: 0;}
 .NEbPic2{background-image: url(../img/3.jpg) !important;}
 .NEbPic3{background-image: url(../img/4.jpg) !important;}
 .NEbPic4{background-image: url(../img/2.jpg) !important;}
