@@ -4,12 +4,12 @@ $(function(){
 	$('.NEhBtn').click(function(){
 		if(flag){
 			$(this).css({'background':'#000','transition':'all 0.5s'});
-			$('.NEhBtn i').css({'width':'34px','height':'34px','margin':'43px 43px','backgroundPosition':'-34px 0px'});
+			$('.NEhBtn i').css({'width':'34px','height':'34px','margin':'33px 43px','backgroundPosition':'-34px 0px'});
 			$('#NEhide').stop(true,true).slideDown(300).css({'display':'block'});
 			flag = false;
 		}else{
 			$(this).css({'background':'#C80E2F','transition':'all 0.5s'});
-			$('.NEhBtn i').css({'width':'35px','height':'23px','margin':'50px 43px','backgroundPosition':'0 -5px'});
+			$('.NEhBtn i').css({'width':'35px','height':'23px','margin':'38.5px 43px','backgroundPosition':'0 -5px'});
 			$('#NEhide').stop(true,true).slideUp(400);
 			flag = true;
 		}		
